@@ -10,7 +10,7 @@ _Fast quiet read only Windows protection built to keep every Free Fire match cle
 
 [![Release](https://img.shields.io/badge/Release-v0.0.3-C47315?style=for-the-badge&labelColor=20120B)](https://github.com/itskonv1/panpos/releases)
 [![Windows](https://img.shields.io/badge/Windows-10%20and%2011%20x64-E59346?style=for-the-badge&labelColor=20120B)](RELEASE_NOTES.md)
-[![Community](https://img.shields.io/badge/Made%20For-APOS ACADEMY%20Community-F0A854?style=for-the-badge&labelColor=20120B)](docs/discord.md)
+[![Community](https://img.shields.io/badge/Made%20For-APOSACADEMY%20Community-F0A854?style=for-the-badge&labelColor=20120B)](docs/discord.md)
 [![License](https://img.shields.io/badge/License-Proprietary-DFC094?style=for-the-badge&labelColor=20120B)](LICENSE)
 
 <p>
