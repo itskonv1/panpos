@@ -1,0 +1,66 @@
+PANPOS SOFTWARE LICENSE AGREEMENT
+Proprietary License — All Rights Reserved
+
+Copyright (c) 2026 kon (@itskonv1). All rights reserved.
+
+This Software License Agreement ("Agreement") governs your download, installation,
+and use of Panpos Free Fire Anti-Cheat, including its desktop application,
+Windows installer, signature vault, documentation, artwork, and associated files
+(collectively, the "Software"), created and owned exclusively by kon ("Author").
+
+By downloading, installing, or running the Software, you agree to be bound by
+the terms of this Agreement. If you do not agree, do not install or use the
+Software.
+
+1. GRANT OF LICENSE (PERSONAL & COMMUNITY USE)
+Subject to full compliance with this Agreement, the Author grants you a limited,
+personal, non-exclusive, non-transferable, revocable, royalty-free license to:
+  (a) Download and install official, unmodified releases of the Software on
+      Windows computers that you own or are authorized to operate; and
+  (b) Use the Software for personal fair-play verification and Free Fire
+      community anti-cheat checks.
+
+2. STRICT RESTRICTIONS & ANTI-TAMPERING
+Except where expressly permitted in writing by the Author, you may NOT:
+  (a) Reverse engineer, decompile, disassemble, decrypt, unpack, or attempt to
+      derive the source code, obfuscated signature tables, detection heuristics,
+      or cryptographic signing logic of the Software;
+  (b) Modify, patch, hook, inject code into, debug, tamper with, or bypass any
+      anti-cheat detector, self-integrity check, signature verification, or
+      update check in the Software;
+  (c) Remove, obscure, or alter any copyright notice, trademark, digital
+      signature, license text, or author attribution ("kon" / "@itskonv1");
+  (d) Redistribute, repackage, mirror, sublicense, rent, lease, sell, or host
+      modified or rebranded builds of the Software; or
+  (e) Use the Software or any portion of its code, assets, or detection logic
+      to build a competing product, cheat bypass, or unauthorized derivative work.
+
+3. OWNERSHIP & INTELLECTUAL PROPERTY
+The Software is licensed, not sold. All title, ownership rights, source code,
+artwork, icons, trademarks, and intellectual property rights in and to Panpos
+remain the sole and exclusive property of kon (@itskonv1).
+
+4. UPDATES & PRIVACY
+Official updates may be delivered through the built-in updater or official
+GitHub releases. The Software operates strictly in read-only Windows user mode
+(Ring 3) to perform local anti-cheat diagnostics and optional user-initiated
+Discord verification.
+
+5. TERMINATION
+This Agreement is effective until terminated. Your rights under this Agreement
+terminate automatically without notice if you breach any restriction in
+Section 2. Upon termination, you must immediately stop using the Software and
+uninstall all copies in your possession.
+
+6. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR UNINTERRUPTED OPERATION.
+
+7. LIMITATION OF LIABILITY
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING GAME ACCOUNT ACTIONS,
+LOSS OF DATA, OR SYSTEM INTERRUPTIONS) ARISING OUT OF THE USE OR INABILITY TO
+USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+For licensing inquiries or authorized permissions, contact kon (@itskonv1).
