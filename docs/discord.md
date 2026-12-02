@@ -8,7 +8,7 @@ _Link your Free Fire UID and Discord ID live seal tamper proof scan receipts and
 
 [![Linking](https://img.shields.io/badge/Linking-Free%20Fire%20UID%20And%20Discord%20ID-C47315?style=for-the-badge&labelColor=20120B)](#linking-your-account)
 [![Proofs](https://img.shields.io/badge/Receipts-Merkle%20And%20HMAC%20Signed-E59346?style=for-the-badge&labelColor=20120B)](#signed-scan-proofs)
-[![Alerts](https://img.shields.io/badge/Alerts-Interactive%20Discord%20Cards-DFC094?style=for-the-badge&labelColor=20120B)](#channel-webhook-alerts)
+[![Alerts](https://img.shields.io/badge/Alerts-Interactive%20Discord%20Cards-DFC094?style=for-the-badge&labelColor=20120B)](#channel-alerts-and-sync)
 
 <p>
   <a href="../README.md">Home</a> ·

@@ -26,7 +26,7 @@ _How Panpos protects your PC privacy and how to report issues safely_
 - **Read Only User Mode** Panpos runs strictly in standard Windows user space using official APIs It never installs kernel drivers never edits game memory and never modifies your emulator files
 - **Private Local Storage** Scan logs and file paths stay inside your own Windows user profile SQLite database Outbound Discord proofs only share signed hashes and categories while Live Shield alerts automatically hide your Windows username
 - **Offline Signature Trust** Panpos checks Windows Authenticode and OS Catalog signatures completely offline with zero third party tracking
-- **Zero Hardcoded Secrets** Webhook links signing keys and bot tokens are never built into the app binary
+- **Protected Build Secrets** Signing private keys and bot tokens are never built into the app binary and community alert relay endpoints are masked at compile time
 - **Signed Auto Updates** Every automatic update checks a pinned Ed25519 signature before running setup
 
 ## Reporting A Security Issue Or Bypass

@@ -20,6 +20,17 @@ _Every update and upgrade shipped for the APOS ACADEMY_
 
 - Dynamic signed rule sync and extra Discord room verification commands
 
+## [0.0.5] - 2026-12-02
+
+### Added
+- **Automatic Emulator Close On Confirmed Cheat** Whenever Live Shield or a full PC scan detects a critical Free Fire cheat Panpos closes running emulator processes first then displays the live Cheat Alert popup showing the exact file name and protection action
+- **Panpos Cream 4 Card Discord Alerts** Redesigned scan reports Live Shield cheat alerts and release notifications into a stacked 4 card Cream and Gold Components V2 layout with Panda banners aligned telemetry blocks italic bullet summaries and automatic detection delivery from installed PCs
+
+### Fixed
+- **Fixed Windows 11 `dxgi.dll` False Positive** Signed Microsoft OS Catalog graphics libraries now verify strictly against PE export name masquerading instead of unsigned hook patterns eliminating false flags on genuine `System32\dxgi.dll` while continuing to catch disguised `opengl32.dll` (`ReShade64.dll`) and unsigned injectors
+- **Welcome Guide Only On First Install** Removed installer welcome reset flags so updating Panpos never shows the First Run Welcome screen again
+- **Clean Release Formatting And Assets** Fixed release Markdown callouts tables and PowerShell code blocks and stripped public version releases down to `Panpos_0.0.5_x64-setup.exe` and `SHA256SUMS.txt`
+
 ## [0.0.4] - 2026-12-01
 
 ### Fixed

@@ -35,14 +35,15 @@ Live Shield runs quietly in the background using one shared host snapshot per ch
 
 Turn on **Auto arm on emulator** in Live Shield or Settings so Panpos starts protecting automatically the moment BlueStacks MSI App Player LDPlayer MuMu SmartGaGa GameLoop or MEmu launches
 
-## Instant Live Cheat Alert Popup
+## Instant Live Cheat Alert And Emulator Close
 
-Whenever Live Shield spots a cheat or tampered library you do not have to hunt through logs
+Whenever Live Shield spots a confirmed cheat or tampered library Panpos reacts before the match continues
 
-- A high visibility alert pops up right inside Panpos no matter which tab you have open
+- Closes any running Free Fire emulator immediately before popping up the on screen alert
+- Brings Panpos straight to the front even if minimized to the Windows taskbar tray
 - Shows the exact detected file name such as `opengl32.dll`
 - Reveals the real disguised internal cheat name such as `ReShade64.dll` when a cheat hides behind a Windows filename
-- Displays the matched rule full path and clear human steps to close or remove it
+- Displays the matched rule full path protection action and clear human steps to remove it
 - Switches the Windows taskbar tray icon to the alert state with the caught filename right in the hover tooltip
 
 ## Instant USB Plug In Detection

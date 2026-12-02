@@ -48,7 +48,7 @@ Every scan and Live Shield cycle verifies Windows integrity and Panpos itself
 
 - **Read Only Ring 3** Uses documented Windows APIs only Never installs a kernel driver never edits game memory and never uploads files from your PC
 - **Salted Hardware ID** Machine IDs are mixed with a random 256 bit local salt and hashed with SHA256 Raw hardware serials are never stored or sent
-- **Local Database Only** Settings scan history and alerts stay inside your own `%APPDATA%\Panpos\data\panpos.db` file with zero embedded webhook secrets
+- **Local Database Only** Settings scan history forensic event logs and findings stay inside your own `%APPDATA%\Panpos\data\panpos.db` SQLite database with zero scattered log files on disk Community alert relay endpoints are masked at compile time and never stored in plaintext
 
 Check [Security Policy](../SECURITY.md) if you need to report a bug or bypass privately
 

@@ -52,14 +52,14 @@ The Panpos setup wizard matches the app look from start to finish
 
 - Cream and Cocoa themed Welcome License Install and Finish screens
 - Fast compressed Windows x64 installer with zero extra bloatware
-- Opens the 3 step First Run Welcome guide automatically after fresh install so you can set up Live Shield and Discord in seconds
+- Opens the 3 step First Run Welcome guide once on a fresh install and skips it automatically on future app updates
 
 ## Verify Your Download
 
 Every release includes `SHA256SUMS.txt` You can confirm your installer has not been modified in PowerShell
 
 ```powershell
-Get-FileHash .\Panpos_0.0.4_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Panpos_0.0.5_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Windows Defender SmartScreen Notice
